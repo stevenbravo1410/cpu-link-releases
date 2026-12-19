@@ -8,7 +8,8 @@ Current builds support **Lighter Mainnet and Testnet only**. Robinhood Chain is 
 Alpha17 corrects the known Mainnet OCO preparation defect in alpha16 and stale reference
 prices. Update before live trading and verify existing protection directly in Lighter.
 Updating preserves unresolved-operation records; explicit operator review is required
-before another entry in that market. Funded protection retesting remains a launch gate.
+before another entry in that market. Core Mainnet acceptance passed locally; manual
+Windows 10/11 acceptance with a signed-in AI client remains a launch gate.
 
 **This repository is public. Anyone can access these files.** It is not a password-protected
 tester portal. Use a dedicated low-balance test account; never upload credentials or private reports.
