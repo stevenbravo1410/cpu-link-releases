@@ -5,7 +5,9 @@ Windows x64 distributions for CPU Link, a local MCP server for Lighter from CPU 
 update feed. The development repository remains private during testing.
 
 Current builds support **Lighter Mainnet and Testnet only**. Robinhood Chain is deferred.
-Alpha16 includes the corrected official signer profiles for both supported networks.
+Alpha16 has a known Mainnet OCO creation defect. Verify Mainnet protection directly in
+Lighter; alpha17 is being prepared. The feed temporarily offers alpha14 to avoid new
+alpha16 installations. Existing newer clients are not automatically downgraded.
 
 **This repository is public. Anyone can access these files.** It is not a password-protected
 tester portal. Use a dedicated low-balance test account; never upload credentials or private reports.
